@@ -18,12 +18,12 @@
       - #방향 점수 : at# = a1 * ar1 + a2 * ar2
         - ar1 : 연속 가중치 (100)
         - ar2 : 여유공간 가중치 (1)
-      - ar = Sum(at1..at8)
+      - ar = Sum(at1..at4)
     - 방어 점수
       - #방향 점수 : df# = d1 * dr1 - d2 * dr2
         - dr1 : 연속 가중치 (100)
         - dr2 : 반대 막힘 가중치
-      - df = Sum(df1..df8)
+      - df = Sum(df1..df4)
     - 총 점수
       - pt = at * ar + df * dr
         - ar : 공격 가중치
